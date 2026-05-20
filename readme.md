@@ -1,5 +1,7 @@
 # Sliding Gallery
 
+![Sliding Gallery Screenshot](./assets/sliding-gallery.png)
+
 A responsive sliding image gallery built with JavaScript, HTML, and CSS.
 The gallery supports swipe gestures on touch devices and smooth navigation between images.
 
@@ -85,10 +87,6 @@ gallery.addEventListener("touchend", (event) => {
 ```
 
 ---
-
-## Screenshots
-
-![Sliding Gallery Screenshot](./assets/sliding-gallery.png)
 
 ## License
 
